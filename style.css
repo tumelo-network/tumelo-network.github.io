@@ -1,0 +1,463 @@
+body {
+    background-color: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #D4AF37;
+    text-align: center;
+}
+
+h2 {
+    color: #D4AF37;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+li {
+    margin: 10px;
+}nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo {
+    color: #D4AF37;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #D4AF37;
+}
+
+section {
+    padding: 40px 20px;
+}/* HOMEPAGE DESIGN */
+
+.hero {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #D4AF37;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 23px;
+}
+
+.intro {
+    color: #D4AF37;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #D4AF37;
+    color: #111827;
+    padding: 14px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: white;
+}/* PROFESSIONAL NAVIGATION BAR */
+
+header {
+    background-color: #0B1120;
+    padding: 10px 30px;
+    border-bottom: 1px solid #D4AF37;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #D4AF37;
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    padding: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #D4AF37;
+}/* ABOUT ME SECTION */
+
+.about {
+    padding: 70px 30px;
+    background-color: #0B1120;
+    text-align: center;
+}
+
+.about h2 {
+    color: #D4AF37;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: left;
+}
+
+.about-text h3 {
+    color: #D4AF37;
+    font-size: 25px;
+}
+
+.about-text p {
+    color: #D1D5DB;
+    font-size: 17px;
+    line-height: 1.9;
+}/* TECHNICAL SKILLS */
+
+.skills {
+    padding: 70px 30px;
+    text-align: center;
+    background-color: #111827;
+}
+
+.skills h2 {
+    color: #D4AF37;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+.skills-intro {
+    color: #D1D5DB;
+    margin-bottom: 40px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.skill-card {
+    background-color: #0B1120;
+    border: 1px solid #D4AF37;
+    border-radius: 10px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    background-color: #1E293B;
+}
+
+.skill-card h3 {
+    color: #D4AF37;
+}
+
+.skill-card p {
+    color: #D1D5DB;
+    line-height: 1.6;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}/* CERTIFICATIONS SECTION */
+
+.certifications {
+    background-color: #0B1120;
+    padding: 70px 30px;
+    text-align: center;
+}
+
+.certifications h2 {
+    color: #D4AF37;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+.certificate-container {
+    max-width: 650px;
+    margin: auto;
+}
+
+.certificate-card {
+    background-color: #111827;
+    border: 1px solid #D4AF37;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.certificate-card h3 {
+    color: #D4AF37;
+    font-size: 28px;
+}
+
+.certificate-name {
+    color: white;
+    font-weight: bold;
+}
+
+.certificate-card p {
+    color: #D1D5DB;
+    line-height: 1.8;
+}
+
+.certificate-status {
+    display: inline-block;
+    color: #D4AF37;
+    border: 1px solid #D4AF37;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}/* NETWORKING PROJECTS */
+
+.projects {
+    background-color: #0B1120;
+    padding: 70px 30px;
+    text-align: center;
+}
+
+.projects h2 {
+    color: #D4AF37;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+.projects-intro {
+    color: #D1D5DB;
+    margin-bottom: 40px;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.project-card {
+    background-color: #111827;
+    border: 1px solid #D4AF37;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+.project-card h3 {
+    color: #D4AF37;
+}
+
+.project-card p {
+    color: #D1D5DB;
+    line-height: 1.8;
+}
+
+.project-card span {
+    color: #D4AF37;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+}/* CONTACT SECTION */
+
+.contact {
+    background-color: #111827;
+    padding: 70px 30px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #D4AF37;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+.contact-intro {
+    color: #D1D5DB;
+    max-width: 650px;
+    margin: 20px auto 40px;
+    line-height: 1.8;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.contact-card {
+    background-color: #0B1120;
+    border: 1px solid #D4AF37;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.contact-card h3 {
+    color: #D4AF37;
+}
+
+.contact-card p {
+    color: white;
+    line-height: 1.7;
+}
+
+.contact-card a {
+    display: inline-block;
+    background-color: #D4AF37;
+    color: #111827;
+    padding: 12px 20px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.contact-card a:hover {
+    background-color: white;
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}<footer>
+    <p>© 2026 Tumelo. All Rights Reserved.</p>
+    <p>Built with HTML, CSS and JavaScript.</p>
+</footer>
+footer {
+    background-color: #0B1120;
+    color: #D1D5DB;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #D4AF37;
+}/* RESPONSIVE WEBSITE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 10px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        padding: 40px 15px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+
+}
