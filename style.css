@@ -6,10 +6,10 @@
 }
 
 body {
-    background-image: url("./image/background.jpg.jpeg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-image: url("./image/background.jpg.jpeg") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
     background-attachment: fixed;
     background-color: #080808;
     color: white;
