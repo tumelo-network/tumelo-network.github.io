@@ -905,4 +905,373 @@ section {
         transform: none;
         transition: none;
     }
+}/* ===== TUMELO TECH HUB ===== */
+
+.tech-hub,
+#network-lab,
+#knowledge-centre,
+#career-tracker {
+    padding: 80px 8%;
+    text-align: center;
+    scroll-margin-top: 80px;
+}
+
+.section-heading h2,
+#network-lab h2,
+#knowledge-centre h2,
+#career-tracker h2 {
+    color: #d4af37;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.section-heading p {
+    color: #ddd;
+    margin-bottom: 35px;
+}
+
+.hub-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.hub-card {
+    background: rgba(15, 15, 15, 0.9);
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+    padding: 30px 20px;
+    transition: 0.4s ease;
+}
+
+.hub-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+}
+
+.hub-card h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.hub-card p {
+    color: white;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hub-btn {
+    display: inline-block;
+    background: #d4af37;
+    color: black;
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hub-btn:hover {
+    background: white;
+    box-shadow: 0 0 15px #d4af37;
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .tech-hub,
+    #network-lab,
+    #knowledge-centre,
+    #career-tracker {
+        padding: 55px 5%;
+    }
+}/* ===== IT KNOWLEDGE CENTRE ===== */
+
+.knowledge-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.knowledge-card {
+    background: rgba(12, 12, 12, 0.92);
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: left;
+    transition: 0.4s ease;
+}
+
+.knowledge-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 22px rgba(212, 175, 55, 0.4);
+}
+
+.knowledge-card h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.knowledge-card p {
+    color: white;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.knowledge-card ul {
+    padding-left: 20px;
+    color: #ddd;
+    line-height: 2;
+}
+
+.knowledge-card li::marker {
+    color: #d4af37;
+}/* ===== JOB APPLICATION TRACKER ===== */
+
+.tracker-box {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 30px;
+    background: rgba(10, 10, 10, 0.95);
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+}
+
+.tracker-box input,
+.tracker-box select {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 15px 0;
+    background: #181818;
+    color: white;
+    border: 1px solid #d4af37;
+    border-radius: 7px;
+}
+
+.tracker-box button {
+    padding: 12px 22px;
+    background: #d4af37;
+    color: black;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.tracker-box button:hover {
+    box-shadow: 0 0 15px #d4af37;
+}
+
+.tracker-box h3 {
+    color: #d4af37;
+    margin: 25px 0 15px;
+}
+
+.application-item {
+    background: #181818;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 12px 0;
+    color: white;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.application-item strong {
+    color: #d4af37;
+}/* ===== CAREER DASHBOARD ===== */
+
+.career-dashboard {
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+.career-dashboard h3 {
+    color: #d4af37;
+    margin-bottom: 25px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.dashboard-card {
+    background: rgba(15, 15, 15, 0.95);
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    padding: 25px 15px;
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 18px rgba(212, 175, 55, 0.4);
+}
+
+.dashboard-card h4 {
+    color: white;
+    font-size: 14px;
+}
+
+.dashboard-card p {
+    color: #d4af37;
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 12px;
+}/* =================================
+   CAREER DASHBOARD
+================================= */
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.dashboard-stats .skill-card {
+    background: rgba(20, 20, 20, 0.9);
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    transition: 0.4s ease;
+}
+
+.dashboard-stats .skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
+
+.dashboard-stats h3 {
+    color: #d4af37;
+    font-size: 35px;
+}
+
+/* =================================
+   QUIZ DESIGN
+================================= */
+
+.quiz-container,
+.tracker-container {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 30px;
+    background: rgba(15, 15, 15, 0.9);
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+}
+
+.quiz-container h3 {
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+#answers {
+    display: grid;
+    gap: 12px;
+}
+
+.answer-btn {
+    padding: 14px;
+    background: #171717;
+    color: white;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.answer-btn:hover:not(:disabled) {
+    background: #d4af37;
+    color: black;
+}
+
+.answer-btn:disabled {
+    opacity: 0.7;
+}
+
+#feedback {
+    margin-top: 20px;
+    color: #d4af37;
+}
+
+#score {
+    margin: 15px 0;
+}
+
+/* =================================
+   APPLICATION TRACKER
+================================= */
+
+.tracker-container input,
+.tracker-container select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    background: #171717;
+    color: white;
+    border: 1px solid #d4af37;
+    border-radius: 7px;
+}
+
+.tracker-container button,
+#next-question {
+    padding: 13px 22px;
+    margin-top: 15px;
+    background: #d4af37;
+    color: black;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tracker-container button:hover,
+#next-question:hover:not(:disabled) {
+    box-shadow: 0 0 18px rgba(212, 175, 55, 0.6);
+    transform: translateY(-3px);
+}
+
+#next-question:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.application-item {
+    padding: 18px;
+    margin-top: 15px;
+    background: #171717;
+    border-left: 3px solid #d4af37;
+    border-radius: 7px;
+}
+
+.application-item p {
+    margin: 7px 0;
+}
+
+.application-item button {
+    background: #8b2020;
+    color: white;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+    .quiz-container,
+    .tracker-container {
+        padding: 18px;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
 }

@@ -8,21 +8,24 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<script src="script.js"></script>
 <body>
     <!-- NAVIGATION BAR -->
-    <nav>
-        <h2 class="logo">TUMELO.</h2>
+   <nav>
+    <h2 class="logo">TUMELO.</h2>
 
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#certifications">Certifications</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#tech-hub">Tech Hub</a></li>
+        <li><a href="#network-lab">Network Lab</a></li>
+        <li><a href="#knowledge-centre">Knowledge</a></li>
+        <li><a href="#career-tracker">Career Tracker</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
 
     <!-- HOME SECTION -->
     <section id="home" class="hero">
@@ -279,8 +282,6 @@
     </div>
 
 </section>
-</section>
-</section>
 
   <!-- CONTACT SECTION -->
 <section id="contact" class="contact">
@@ -324,5 +325,267 @@
 </section>
 
 <script src="script.js"></script>
+<!-- NEW FEATURES SECTION -->
+<section id="tech-hub" class="tech-hub">
+    <div class="section-heading">
+        <h2>MY TECH HUB</h2>
+        <p>Explore, learn and grow with practical IT resources.</p>
+    </div>
+
+    <div class="hub-container">
+
+        <div class="hub-card">
+            <h3>Network Troubleshooting Simulator</h3>
+            <p>Practise networking concepts, IP addressing and troubleshooting.</p>
+            <a href="#network-lab" class="hub-btn">Explore Network Lab</a>
+        </div>
+
+        <div class="hub-card">
+            <h3>IT Knowledge Centre</h3>
+            <p>Explore CCNA notes, Cisco commands and networking guides.</p>
+            <a href="#knowledge-centre" class="hub-btn">Explore Knowledge</a>
+        </div>
+
+        <div class="hub-card">
+            <h3>Job Application Tracker</h3>
+            <p>Organise your job applications and interview progress.</p>
+            <a href="#career-tracker" class="hub-btn">Track Applications</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="network-lab" class="learning-section">
+    <h2>NETWORK TROUBLESHOOTING LAB</h2>
+    <p>Test your CCNA knowledge and improve your networking skills.</p>
+
+    <div class="quiz-box">
+        <h3>Networking Challenge</h3>
+
+        <p id="question">What command displays IP interface information on a Cisco router?</p>
+
+        <div id="answers">
+            <button class="answer-btn" onclick="checkAnswer(this, false)">show running-config</button>
+            <button class="answer-btn" onclick="checkAnswer(this, true)">show ip interface brief</button>
+            <button class="answer-btn" onclick="checkAnswer(this, false)">copy startup-config</button>
+        </div>
+
+        <p id="feedback"></p>
+        <p id="score">Score: 0</p>
+
+        <button id="next-question" onclick="nextQuestion()">Next Question</button>
+    </div>
+</section>
+
+<section id="knowledge-centre" class="learning-section">
+    <h2>MY IT KNOWLEDGE CENTRE</h2>
+    <p>My personal library of networking knowledge and technical resources.</p>
+
+    <div class="knowledge-container">
+
+        <div class="knowledge-card">
+            <h3>Cisco Commands</h3>
+            <p>Useful Cisco IOS commands for configuring and troubleshooting routers and switches.</p>
+            <ul>
+                <li>show ip interface brief</li>
+                <li>show running-config</li>
+                <li>show ip route</li>
+                <li>show vlan brief</li>
+            </ul>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>Routing Protocols</h3>
+            <p>Understanding dynamic routing protocols.</p>
+            <ul>
+                <li>OSPF</li>
+                <li>EIGRP</li>
+                <li>RIP</li>
+                <li>Routing tables</li>
+            </ul>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>IP Addressing</h3>
+            <p>Important concepts for network addressing.</p>
+            <ul>
+                <li>IPv4 and IPv6</li>
+                <li>Subnetting</li>
+                <li>CIDR notation</li>
+                <li>Wildcard masks</li>
+            </ul>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>Switching Technologies</h3>
+            <p>Important switching concepts.</p>
+            <ul>
+                <li>VLANs</li>
+                <li>Trunking</li>
+                <li>VTP</li>
+                <li>Spanning Tree</li>
+            </ul>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>Network Redundancy</h3>
+            <p>Understanding network availability.</p>
+            <ul>
+                <li>HSRP</li>
+                <li>GLBP</li>
+                <li>Gateway redundancy</li>
+            </ul>
+        </div>
+
+        <div class="knowledge-card">
+            <h3>My Practical Labs</h3>
+            <p>Documenting my networking practice.</p>
+            <ul>
+                <li>Multi-Area OSPF</li>
+                <li>HSRP Configuration</li>
+                <li>VLAN Configuration</li>
+                <li>Routing Labs</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+<div class="career-dashboard">
+    <h3>MY CAREER DASHBOARD</h3>
+
+    <div class="dashboard-grid">
+
+        <div class="dashboard-card">
+            <h4>Total Applications</h4>
+            <p id="total-applications">0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h4>Interviews</h4>
+            <p id="total-interviews">0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h4>Successful</h4>
+            <p id="total-successful">0</p>
+        </div>
+
+    </div>
+</div>
+<section id="career-tracker" class="learning-section">
+    <h2>MY CAREER TRACKER</h2>
+    <p>Organise and monitor my IT job applications.</p>
+
+    <div class="tracker-box">
+
+        <h3>Add New Application</h3>
+
+        <input type="text" id="company"
+            placeholder="Company name">
+
+        <input type="text" id="position"
+            placeholder="Job position">
+
+        <input type="date" id="application-date">
+
+        <select id="application-status">
+            <option value="Applied">Applied</option>
+            <option value="Interview">Interview</option>
+            <option value="Shortlisted">Shortlisted</option>
+            <option value="Successful">Successful</option>
+            <option value="Unsuccessful">Unsuccessful</option>
+        </select>
+
+        <button onclick="addApplication()">
+            Add Application
+        </button>
+
+        <h3>My Applications</h3>
+
+        <div id="application-list"></div>
+
+        <p id="application-count">
+            Total Applications: 0
+        </p>
+
+    </div>
+</section>
+<!-- CAREER DASHBOARD -->
+<section id="career-dashboard">
+    <div class="section-heading">
+        <h2>MY CAREER DASHBOARD</h2>
+        <p>Track my professional journey.</p>
+    </div>
+
+    <div class="dashboard-stats">
+        <div class="skill-card">
+            <h3 id="total-applications">0</h3>
+            <p>Applications</p>
+        </div>
+
+        <div class="skill-card">
+            <h3 id="total-interviews">0</h3>
+            <p>Interviews</p>
+        </div>
+
+        <div class="skill-card">
+            <h3 id="total-successful">0</h3>
+            <p>Successful</p>
+        </div>
+    </div>
+</section>
+
+<!-- CCNA NETWORKING QUIZ -->
+<section id="network-quiz">
+    <div class="section-heading">
+        <h2>TEST YOUR NETWORKING KNOWLEDGE</h2>
+        <p>Challenge yourself with CCNA questions.</p>
+    </div>
+
+    <div class="quiz-container">
+        <h3 id="question"></h3>
+        <div id="answers"></div>
+        <p id="feedback"></p>
+        <p id="score">Score: 0</p>
+        <button id="next-question" disabled>
+            Next Question
+        </button>
+    </div>
+</section>
+
+<!-- JOB APPLICATION TRACKER -->
+<section id="application-tracker">
+    <div class="section-heading">
+        <h2>JOB APPLICATION TRACKER</h2>
+        <p>Keep track of your career opportunities.</p>
+    </div>
+
+    <div class="tracker-container">
+        <input type="text" id="company"
+            placeholder="Company name">
+
+        <input type="text" id="position"
+            placeholder="Job position">
+
+        <input type="date" id="application-date">
+
+        <select id="application-status">
+            <option value="Applied">Applied</option>
+            <option value="Interview">Interview</option>
+            <option value="Successful">Successful</option>
+            <option value="Rejected">Rejected</option>
+        </select>
+
+        <button onclick="addApplication()">
+            Add Application
+        </button>
+
+        <p id="application-count">
+            Total Applications: 0
+        </p>
+
+        <div id="application-list"></div>
+    </div>
+</section>
 </body>
 </html>
