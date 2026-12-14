@@ -1274,4 +1274,171 @@ section {
     .dashboard-stats {
         grid-template-columns: 1fr;
     }
+}/* =====================================
+   NETWORKING TOOLS - BLACK & GOLD
+===================================== */
+
+.tool-section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    color: #d4af37;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #ccc;
+}
+
+.tool-card {
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 35px;
+    background: rgba(15, 15, 15, 0.9);
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.12);
+    text-align: left;
+}
+
+.tool-card h3 {
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.tool-card label {
+    display: block;
+    color: white;
+    margin: 15px 0 8px;
+}
+
+.tool-card input {
+    width: 100%;
+    padding: 13px;
+    background: #222;
+    color: white;
+    border: 1px solid #d4af37;
+    border-radius: 7px;
+    margin-bottom: 12px;
+}
+
+.tool-card button {
+    background: #d4af37;
+    color: black;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tool-card button:hover {
+    box-shadow: 0 0 18px #d4af37;
+    transform: translateY(-3px);
+}
+
+#subnetResults {
+    color: white;
+    margin-top: 25px;
+    line-height: 2;
+}
+
+#subnetResults h3 {
+    color: #d4af37;
+}
+
+/* COMMAND LIBRARY */
+
+.command-item {
+    padding: 18px;
+    margin-top: 15px;
+    background: #1c1c1c;
+    border-left: 3px solid #d4af37;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.command-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 0 12px rgba(212,175,55,0.3);
+}
+
+.command-item h4 {
+    color: #d4af37;
+    margin-bottom: 8px;
+}
+
+.command-item p {
+    color: #ccc;
+}
+
+/* NETWORKING LAB GALLERY */
+
+.lab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.lab-card {
+    background: rgba(15,15,15,0.92);
+    border: 1px solid #d4af37;
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.4s;
+    text-align: left;
+}
+
+.lab-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(212,175,55,0.4);
+}
+
+.lab-card span {
+    color: #d4af37;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.lab-card h3 {
+    color: #d4af37;
+    margin: 15px 0;
+}
+
+.lab-card p {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.lab-card a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lab-card a:hover {
+    text-shadow: 0 0 10px #d4af37;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .tool-section {
+        padding: 55px 5%;
+    }
+
+    .tool-card {
+        padding: 20px;
+    }
+
+    .lab-grid {
+        grid-template-columns: 1fr;
+    }
 }
